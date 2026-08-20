@@ -25,8 +25,8 @@ four-person project, developed in the [TeamIngSwPolimi][team] organisation.
 
 [personal]: https://github.com/alessandromarina
 [linkedin]: https://www.linkedin.com/in/alessandro-marina-152691211
-[is]: https://github.com/alessandromarinapolimi/IS24_LB02
+[is]: https://github.com/TeamIngSwPolimi/IS24_LB02
 [pfapi]: https://github.com/alessandromarinapolimi/PFAPI24_Marina_10797189
 [rota]: https://github.com/alessandromarinapolimi/ProgettoSoftware_2025
 [rl]: https://github.com/alessandromarinapolimi/ProgettoRetiLogiche_2024
-[team]: https://github.com/TeamIngSwPolimi/IS24_LB02
+[team]: https://github.com/TeamIngSwPolimi
